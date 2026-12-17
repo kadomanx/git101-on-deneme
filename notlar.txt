@@ -1,2 +1,2 @@
-"Merhaba Git!"
+"Merhaba Git ve Github 101!"
 "İkinci satır eklendi"
